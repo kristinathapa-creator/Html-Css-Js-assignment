@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q7 Add New Items</title>
+</head>
+<body>
+
+    <h2>My Shopping List</h2>
+
+    <input type="text" id="item" placeholder="Enter an item">
+
+    <button onclick="addItem()">Add Item</button>
+
+    <ul id="myList"></ul>
+
+    <script>
+        function addItem() {
+            let item = document.getElementById("item").value;
+
+            let li = document.createElement("li");
+
+            li.textContent = item;
+
+            document.getElementById("myList").appendChild(li);
+
+            document.getElementById("item").value = "";
+        }
+    </script>
+
+</body>
+</html>

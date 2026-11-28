@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q6 Change Image</title>
+</head>
+<body>
+
+    <h2>Change Image</h2>
+
+    <img id="myImage" src="https://placehold.co/300x200?text=Cat" width="300" alt="Cat">
+
+    <br><br>
+
+    <button onclick="changeImage()">Change Image</button>
+
+    <script>
+        function changeImage() {
+            document.getElementById("myImage").src = "https://placehold.co/300x200?text=Dog";
+        }
+    </script>
+
+</body>
+</html>
